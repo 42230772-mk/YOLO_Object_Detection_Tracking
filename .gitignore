@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+
+# Optional model file downloaded automatically by YOLO
+yolov8n.pt
